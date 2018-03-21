@@ -1,7 +1,6 @@
 Welcome to the Public.SDK.DataAccess.SQL.DotnetStd.Test wiki!
 Below please find the sample code for Public.SDK.DataAccess.SQL.DotnetStd
 
-***
 
 `
             //For MySQL db

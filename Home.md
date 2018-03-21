@@ -1,4 +1,8 @@
 Welcome to the Public.SDK.DataAccess.SQL.DotnetStd.Test wiki!
+Below please find the sample code for Public.SDK.DataAccess.SQL.DotnetStd
+
+***
+
 `
             //For MySQL db
             using (Public.SDK.Database.MySQLDB db = new MySQLDB("[your conection string]"))

@@ -1,7 +1,7 @@
 Welcome to the Public.SDK.DataAccess.SQL.DotnetStd.Test wiki!
 Below please find the sample code for Public.SDK.DataAccess.SQL.DotnetStd
-`//For MySQL db
-using (Public.SDK.Database.MySQLDB db = new MySQLDB("[your conection string]"))
+//For MySQL db
+'using (Public.SDK.Database.MySQLDB db = new MySQLDB("[your conection string]"))
 {
     string sql = "SELECT * FROM sandbox.Staffs";
 
@@ -10,8 +10,8 @@ using (Public.SDK.Database.MySQLDB db = new MySQLDB("[your conection string]"))
     db.ExecuteNonQuery("[sql]", CommandType.Text);
 }
 `
-`//For Ms SQL server db
-using (Public.SDK.Database.MSSQLDB db = new MSSQLDB("[your conection string]"))
+//For Ms SQL server db
+'using (Public.SDK.Database.MSSQLDB db = new MSSQLDB("[your conection string]"))
 {
     string sql = "SELECT * FROM sandbox.Staffs";
 
